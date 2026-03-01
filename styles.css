@@ -24,6 +24,20 @@ body {
   padding: 2rem 0;
   margin-bottom: 2rem;
 }
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.profile-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+}
+.header-text { min-width: 0; }
 .header .name {
   margin: 0 0 0.25rem 0;
   font-size: 1.75rem;
@@ -208,6 +222,8 @@ body {
 
 /* ----- Responsive ----- */
 @media (max-width: 600px) {
+  .header-inner { flex-wrap: wrap; }
+  .profile-photo { width: 96px; height: 96px; }
   .job-header { flex-direction: column; align-items: flex-start; }
   .link-cards { flex-direction: column; }
   .link-card { min-width: 100%; }
